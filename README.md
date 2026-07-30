@@ -1,0 +1,1 @@
+My lab for learning to build AI agents. Four weeks, eight hours per week, starting from no programming background
